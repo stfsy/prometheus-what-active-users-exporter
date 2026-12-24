@@ -1,7 +1,14 @@
 name: tests
 
-on: push
-
+on:
+  push:
+    branches:
+      - main
+      - "release/**"
+      - "release-*"
+  pull_request:
+    branches:
+      - main
 jobs:
   build:
     timeout-minutes: 10
